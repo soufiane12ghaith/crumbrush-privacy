@@ -1,0 +1,18 @@
+# app-ads.txt for CrumbRush (com.sb.crumbrush) — CrumbRushStudio
+# Hosted at root: https://<your-project>.vercel.app/app-ads.txt
+#
+# Status: Ready for future ad network integration (v1.1.0+).
+# Lines starting with '#' are comments and are ignored by ad crawlers.
+# When you integrate Google AdMob and/or Unity Ads, edit this file directly on
+# GitHub (no re-upload needed!), uncomment the relevant lines below, and replace
+# the placeholders with your REAL authorized seller lines from each dashboard:
+#
+# --- Google AdMob ---
+# Copy your exact line from: AdMob > Apps > View all apps > app-ads.txt
+# Example format:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# --- Unity Ads / LevelPlay ---
+# Copy your exact lines from: Unity Cloud / Monetization > Setup > Ads.txt
+# Example format:
+# unity3d.com, YOUR_ORGANIZATION_ID, DIRECT, 96cabb5fbdde37a7
